@@ -14,4 +14,4 @@ Please see [Meditation](Meditation) for more information about this issue. If it
 
 #### Slow performance of Webapp
 
-Try reloading the page with F5. If it does not change anything, try clearing your browser's cache and restart your browser. Contact support if nothing helps.
+Try reloading the page with `F5`. If it does not change anything, try clearing your browser's cache and restart your browser. Contact support if nothing helps.

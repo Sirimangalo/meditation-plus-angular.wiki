@@ -3,7 +3,7 @@
 - [Home](Home)
 - Documentation
   - Home
-  - Meditation
+  - [Meditation](Meditation)
   - Chat
   - Questions
   - Profile

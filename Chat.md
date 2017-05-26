@@ -1,4 +1,4 @@
-The _Chat_ tab allows you to interact with other users.
+The _Chat_ tab allows you to interact with other users by writing messages that are up to 1000 characters long.
 
 #### Emojis
 

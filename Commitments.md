@@ -1,0 +1,1 @@
+The _Commit_ page allows you to sign up for various commitments.

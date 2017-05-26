@@ -1,0 +1,1 @@
+The _Appointments/Schedule_ page allows users to book one-on-one appointments with Ven. Yuttadhammo Bhikkhu for private meditation instruction. The online course runs for approximately 14 weeks and is offered at no charge. You'll find all necessary information on the page itself. 

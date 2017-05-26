@@ -1,5 +1,8 @@
 The _Meditation_ tab allows you to post a meditation session to the app and view sessions currently in progress by others. The list of sessions also shows recently completed sessions below the active ones. Above the list there is a graph with the numbers 0-23 below it. The numbers represent hours of the day, and the current hour is highlighted (this is based on UTC standard time if you haven't set your timezone in your profile). The bar graphs represent total minutes of meditation per hour for the last month, meant to give an idea of when you are most likely to find other meditators online.
 
+#### Meditation statistics graph
+
+At the top of the page there is a graph showing the hours of a day from 1 to 23 and the amount of minutes that were totally spend by users meditating in each hour.
 
 #### Alarm sound
 
@@ -18,10 +21,22 @@ There are three possible ways for getting a sound signal when the meditation is 
 |115|115|
 |120|120|
 
-... or any of these values as **only** walking or sitting. **Please note** that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file).
+... or any of these values as **only** walking or sitting. **Please note** that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file) and this will only work, if the browser supports the `.ogg` format (see [here](https://www.w3schools.com/html/html5_audio.asp)).
 
 3. You can also activate in the profile settings to receive Push notifications in your browser (not Safari). This will show a little notification popup without a sound in your browser. On some mobile devices this can trigger the standard notification sound even if the phone is in sleep mode as an alarm.
 
 #### Logging offline sessions
 
 see [Profile Settings](Profile)
+
+#### Giving Anumodanā
+
+A user can give Anumodanā to all users meditating (can be interpreted as a 'thumbs up') by clicking on the :pray: icon at the top of the list.
+
+#### Commitment Status
+
+A box with the current commitment status will appear if the user has one. See [commitment](Commitment).
+
+#### Screenshots
+
+[[ressources/screen_meditation.png]]

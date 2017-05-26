@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - Documentation
+  - Signup/Login(Login)
   - Home
   - [Meditation](Meditation)
   - Chat

@@ -1,6 +1,6 @@
 # table of contents
 
-- [Introduction](home)
+- [Introduction](Introduction)
 - Documentation
   - Home
   - Meditation

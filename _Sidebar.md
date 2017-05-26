@@ -12,3 +12,4 @@
   - [Commitments](Commitments)
   - [Testimonials](Testimonials)
   - [Livestream](Livestream)
+- [Troubleshooting](Troubleshooting)

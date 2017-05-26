@@ -38,4 +38,6 @@ Clicking on the blue pencil icon opens the profile settings. The following chang
 
 #### Screenshots
 
-[[ressources/screen_profile.png]]
+[[ressources/screen_profile_1.png]]
+
+[[ressources/screen_profile_2.png]]

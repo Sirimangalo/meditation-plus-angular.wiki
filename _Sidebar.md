@@ -3,12 +3,12 @@
 - [Home](Home)
 - Documentation
   - [Signup/Login](Login)
-  - Home
+  - [Home](Home Screen)
   - [Meditation](Meditation)
-  - Chat
-  - Questions
-  - Profile
-  - Schedule/Appointments
-  - Commitments
-  - Testimonials
-  - Livestream
+  - [Chat](Chat)
+  - [Questions](Ask)
+  - [Profile](Profile)
+  - [Schedule/Appointments](Appointments)
+  - [Commitments](Commitments)
+  - [Testimonials](Testimonials)
+  - [Livestream](Livestream)

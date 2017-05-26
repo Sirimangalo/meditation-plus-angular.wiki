@@ -18,7 +18,7 @@ There are three possible ways for getting a sound signal when the meditation is 
 |115|115|
 |120|120|
 
-... or any of these values as **only** walking or sitting.
+... or any of these values as **only** walking or sitting. **Please note** that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file).
 
 3. You can also activate in the profile settings to receive Push notifications in your browser (not Safari). This will show a little notification popup without a sound in your browser. On some mobile devices this can trigger the standard notification sound even if the phone is in sleep mode as an alarm.
 

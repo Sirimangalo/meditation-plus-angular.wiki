@@ -1,0 +1,1 @@
+On the _Testimonials_ page you can submit experiences with the meditation technique (found [in the booklet](https://www.sirimangalo.org/text/how-to-meditate/) on how to meditate). **Please note** that testimonials will only only displayed after they have been reviewed by an admin.

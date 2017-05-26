@@ -1,9 +1,9 @@
-# table of contents
+# overview
 
 - [Home](Home)
 - Documentation
   - [Signup/Login](Login)
-  - [Home](Home Screen)
+  - [Home](HomeScreen)
   - [Meditation](Meditation)
   - [Chat](Chat)
   - [Questions](Ask)
@@ -12,3 +12,4 @@
   - [Commitments](Commitments)
   - [Testimonials](Testimonials)
   - [Livestream](Livestream)
+- [Troubleshooting](Troubleshooting)

@@ -1,5 +1,13 @@
 Clicking on an user's avatar or name will load the _Profile_ page.
 
+#### Profile picture
+
+The profile picture appears, if the user has registered with the same email address of his account at [Gravatar](https://en.gravatar.com/) and has associated an image with his email address there.
+
+#### Logging offline meditations
+
+In the upper section of the page under the profile image is a form that can be used to log offline meditations.
+
 #### Badges
 
 - Users who have been meditating for 10 days in a row will receive a **badge**.
@@ -8,3 +16,26 @@ Clicking on an user's avatar or name will load the _Profile_ page.
 There are the following badge levels:
 
 [[ressources/badges.png]]
+
+#### Statistics
+
+If the user has not disabled this feature, the profile page displays a meditation history of this user.
+
+#### Settings
+
+Clicking on the blue pencil icon opens the profile settings. The following changes are possible:
+
+- Name
+- Email
+- Description
+- Website
+- Country
+- Timezone
+- Meditation sound
+- Notification options
+- Privacy options
+- Password
+
+#### Screenshots
+
+[[ressources/screen_profile.png]]

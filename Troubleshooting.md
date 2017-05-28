@@ -1,4 +1,4 @@
-Please check first if the problem you have with the _Meditation+ Webapp_ is listed below. If not, either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) or alternatively send an email to `it`@sirimangalo.org
+Please check first if the problem you have with the _Meditation+ Web app_ is listed below. If not, either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) or alternatively send an email to `it`@sirimangalo.org
 
 #### I forgot my password
 
@@ -10,8 +10,8 @@ Please also check your spam folder. If you didn't got any email, try to login an
 
 #### Meditation alarm does not work
 
-Please see [Meditation](Meditation) for more information about this issue. If it does not work at all, please consider using a seperate timer app.
+Please see [Meditation](Meditation) for more information about this issue. If it does not work at all, please consider using a separate timer app.
 
-#### Slow performance of Webapp
+#### Slow performance of Web app
 
 Try reloading the page with `F5`. If it does not change anything, try clearing your browser's cache and restart your browser. Contact support if nothing helps.

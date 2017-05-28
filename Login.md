@@ -1,4 +1,4 @@
-In order to use the Webapp a user account is necessary. The following information are needed for signing up:
+In order to use the Web app a user account is necessary. The following information are needed for signing up:
 
 - email address (requires verification)
 - username (only upper-/lowercase characters, numbers, `_` or `.` are and a minimum length of 3 characters)
@@ -7,4 +7,4 @@ In order to use the Webapp a user account is necessary. The following informatio
 
 #### Screenshots
 
-[[ressources/screen_loginsignup.png]]
+[[res/screen_loginsignup.png]]

@@ -23,7 +23,7 @@ There are three possible ways for getting a sound signal when the meditation is 
 
 ... or any of these values as **only** walking or sitting. **Please note** that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file) and this will only work, if the browser supports the `.ogg` format (see [here](https://www.w3schools.com/html/html5_audio.asp)).
 
-3. You can also activate in the profile settings to receive Push notifications in your browser (not Safari). This will show a little notification popup without a sound in your browser. On some mobile devices this can trigger the standard notification sound even if the phone is in sleep mode as an alarm.
+3. You can also activate in the profile settings to receive Push notifications in your browser (not Safari). This will show a little notification pop-up without a sound in your browser. On some mobile devices this can trigger the standard notification sound even if the phone is in sleep mode as an alarm.
 
 #### Logging offline sessions
 
@@ -39,4 +39,4 @@ A box with the current commitment status will appear if the user has one. See [c
 
 #### Screenshots
 
-[[ressources/screen_meditation.png]]
+[[res/screen_meditation.png]]

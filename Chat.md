@@ -10,8 +10,8 @@ You can mention other users by typing `@` followed by the **username** (not the 
 
 #### Menu
 
-Clicking on own messages or long pressing on them (on touch devices) opens a menu to modify or delete the messsage.
+Clicking on own messages or long pressing on them (on touch devices) opens a menu to modify or delete the message.
 
 #### Screenshots
 
-[[ressources/screen_chat.png]]
+[[res/screen_chat.png]]

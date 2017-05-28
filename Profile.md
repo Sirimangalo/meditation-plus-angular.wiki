@@ -15,7 +15,7 @@ In the upper section of the page under the profile image is a form that can be u
 
 There are the following badge levels:
 
-[[ressources/badges.png]]
+[[res/badges.png]]
 
 #### Statistics
 
@@ -38,6 +38,6 @@ Clicking on the blue pencil icon opens the profile settings. The following chang
 
 #### Screenshots
 
-[[ressources/screen_profile_1.png]]
+[[res/screen_profile_1.png]]
 
-[[ressources/screen_profile_2.png]]
+[[res/screen_profile_2.png]]

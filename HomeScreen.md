@@ -17,4 +17,4 @@ The count of new chat messages or questions are being indicated in the tab next 
 
 #### Screenshots
 
-[[ressources/screen_home.png]]
+[[res/screen_home.png]]

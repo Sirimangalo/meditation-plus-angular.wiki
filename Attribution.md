@@ -1,0 +1,2 @@
+- Icon "Sitting Meditation: by Freepik from www.flaticon.com is licensed under CC BY 3.0
+- Sound "Notification Sound": "Solemn" from www.notificationsounds.com is licensed under CC BY 4.0

@@ -1,7 +1,7 @@
 In order to use the Web app a user account is necessary. The following information are needed for signing up:
 
 - email address (requires verification)
-- username (only upper-/lowercase characters, numbers, `_` or `.` are and a minimum length of 3 characters)
+- username (only upper-/lowercase characters, numbers, `_` or `.` are allowed and the minimum length is 3 characters)
 - name
 - password
 

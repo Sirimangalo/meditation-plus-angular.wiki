@@ -2,6 +2,10 @@ Please check first if the problem you have with the _Meditation+ Web app_ is lis
 * either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) 
 * or alternatively send an email to `it`@sirimangalo.org
 
+
+
+## Known issues
+
 #### I forgot my password
 
 Please click on `Forgot Password` on the login page to reset your password.

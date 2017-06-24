@@ -1,4 +1,6 @@
-Please check first if the problem you have with the _Meditation+ Web app_ is listed below. If not, either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) or alternatively send an email to `it`@sirimangalo.org
+Please check first if the problem you have with the _Meditation+ Web app_ is listed below. If not, then 
+* either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) 
+* or alternatively send an email to `it`@sirimangalo.org
 
 #### I forgot my password
 

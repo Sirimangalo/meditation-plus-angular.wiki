@@ -12,7 +12,7 @@ Please click on `Forgot Password` on the login page to reset your password.
 
 #### Email activation does not work
 
-Please also check your spam folder. If you didn't got any email, try to login anyway and a link for resending the activation email will appear. If nothing helps, contact the support email. 
+Please also check your spam folder. If you didn't get any email, try to login anyway and a link for resending the activation email will appear. If nothing helps, contact the support email. 
 
 #### Meditation alarm does not work
 

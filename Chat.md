@@ -16,4 +16,4 @@ Clicking on own messages or long pressing on them (on touch devices) opens a men
 
 [[res/screen_chat.png]]
 
-[Test](#Menu)
+[Test](#menu)

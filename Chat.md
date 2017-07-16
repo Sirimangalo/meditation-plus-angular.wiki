@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Emojis](#emojis)
+- [Mentions & Tab completion](#mentions--tab-completion)
+- [Menu](#menu)
+- [Screenshots](#screenshots)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 The _Chat_ tab allows you to interact with other users by writing messages that are up to 1000 characters long.
 
 #### Emojis

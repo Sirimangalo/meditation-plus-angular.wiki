@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Known issues](#known-issues)
+    - [I forgot my password](#i-forgot-my-password)
+    - [Email activation does not work](#email-activation-does-not-work)
+    - [Meditation alarm does not work](#meditation-alarm-does-not-work)
+    - [Slow performance of Web app](#slow-performance-of-web-app)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Please check first if the problem you have with the _Meditation+ Web app_ is listed below. If not, then 
 * either [open an issue](https://github.com/Sirimangalo/meditation-plus-angular/issues/new) at this repository (requires GitHub account) 
 * or alternatively send an email to `it`@sirimangalo.org

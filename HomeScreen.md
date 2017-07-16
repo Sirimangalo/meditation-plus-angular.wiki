@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Navigation](#navigation)
+- [Online users](#online-users)
+- [Chat and question indicators](#chat-and-question-indicators)
+- [Screenshots](#screenshots)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 The **Home** screen appears right after logging into the App. It consists of three components which can be changed by clicking on one of the tabs
 
 - [Meditation](Meditation) 

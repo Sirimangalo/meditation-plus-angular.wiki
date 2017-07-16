@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Meditation statistics graph](#meditation-statistics-graph)
+- [Alarm sound](#alarm-sound)
+- [Logging offline sessions](#logging-offline-sessions)
+- [Giving Anumodanā](#giving-anumodan%C4%81)
+- [Commitment Status](#commitment-status)
+- [Screenshots](#screenshots)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 The _Meditation_ tab allows you to post a meditation session to the app and view sessions currently in progress by others. The list of sessions also shows recently completed sessions below the active ones. Above the list there is a graph with the numbers 0-23 below it. The numbers represent hours of the day, and the current hour is highlighted (this is based on UTC standard time if you haven't set your timezone in your profile). The bar graphs represent total minutes of meditation per hour for the last month, meant to give an idea of when you are most likely to find other meditators online.
 
 #### Meditation statistics graph

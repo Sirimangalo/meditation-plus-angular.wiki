@@ -1,6 +1,6 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**table of contents**
+
 
 - [Profile picture](#profile-picture)
 - [Logging offline meditations](#logging-offline-meditations)

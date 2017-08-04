@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 
-- [Known issues](#known-issues)
+- [Common problems](#common-problems)
     - [I forgot my password](#i-forgot-my-password)
     - [Email activation does not work](#email-activation-does-not-work)
     - [Meditation alarm does not work](#meditation-alarm-does-not-work)
@@ -16,7 +16,7 @@ Please check first if the problem you have with the _Meditation+ Web app_ is lis
 
 
 
-## Known issues
+## Common problems
 
 #### I forgot my password
 

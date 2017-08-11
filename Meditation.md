@@ -17,7 +17,7 @@ The _Meditation_ tab allows you to post a meditation session to the app and view
 
 At the top of the page there is a graph showing the hours of a day from 1 to 23 and the amount of minutes that were totally spend by users meditating in each hour.
 
-#### Alarm sound
+#### Meditation alarm
 
 There are three possible ways for getting a sound signal when the meditation is over:
 

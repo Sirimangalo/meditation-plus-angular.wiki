@@ -23,18 +23,7 @@ There are three possible ways for getting a sound signal when the meditation is 
 
 1. The standard alarm using a timer of the browser. This will work on most devices if they don't fall into a sleep mode after some time (after ca. 15-20 minutes). On mobile devices the sound will most likely not play because the device will stop the execution of the timer in the browser for the matter of security or battery saving.
 
-2. Tricking your browser by playing a static sound file in the background which only contains silence and the alarm sound at the correct time. This method seems to work good on mobile devices (tested with Android). In order to use this feature, activate the **stable bell** option in the profile settings. The sound files are limited to the following combinations of walking and sitting:
-
-|walking|sitting|
-|:-----:|:-----:|
-|5|5|
-|10|10|
-|15|10|
-|...|...|
-|115|115|
-|120|120|
-
-... or any of these values as **only** walking or sitting. **Please note** that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file) and this will only work, if the browser supports the `.ogg` format (see [here](https://www.w3schools.com/html/html5_audio.asp)).
+2. Tricking your browser by playing a static sound file in the background which only contains silence and the alarm sound at the correct time. This method seems to work good on mobile devices (tested with Android). In order to use this feature, activate the **stable bell** option in the profile settings. **Please note** that this will only work if the number of minutes for both walking and sitting end with 0 or 5 and that this feature might consume up to ~ 1.5 MB of traffic (for downloading the sound file) and this will only work, if the browser supports the `.ogg` format (see [here](https://www.w3schools.com/html/html5_audio.asp)).
 
 3. You can also activate in the profile settings to receive Push notifications in your browser (not Safari). This will show a little notification pop-up without a sound in your browser. On some mobile devices this can trigger the standard notification sound even if the phone is in sleep mode as an alarm.
 
